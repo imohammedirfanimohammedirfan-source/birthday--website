@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amreen &amp; Me — Forever &amp; Always</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Quicksand:wght@400;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+
+<main class="birthday-gate" id="birthdayGate" aria-live="polite">
+  <p class="eyebrow">A little birthday surprise is on its way</p>
+  <h1>For Amreen<br><span class="name">only at midnight</span></h1>
+  <div class="countdown">
+    <p class="countdown-label">Counting down to your birthday</p>
+    <div class="countdown-units" id="birthdayCountdown">
+      <div><strong id="countdownDays">0</strong><span>days</span></div>
+      <div><strong id="countdownHours">0</strong><span>hours</span></div>
+      <div><strong id="countdownMinutes">0</strong><span>minutes</span></div>
+      <div><strong id="countdownSeconds">0</strong><span>seconds</span></div>
+    </div>
+    <p class="countdown-message" id="countdownMessage">Until 28 July 2026, 12:00 AM</p>
+  </div>
+  <button class="open-btn" id="startBirthday" type="button" hidden>Start Birthday 🎉</button>
+</main>
+
+<div class="book">
+  <div class="thread">
+    <svg width="22" height="100%" viewBox="0 0 22 560" preserveAspectRatio="none" style="position:absolute;inset:0;">
+      <path d="M11 10
+        C 22 40, 0 70, 11 100
+        C 22 130, 0 160, 11 190
+        C 22 220, 0 250, 11 280
+        C 22 310, 0 340, 11 370
+        C 22 400, 0 430, 11 460
+        C 22 490, 0 520, 11 550"
+        fill="none" stroke="url(#threadGrad)" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 9"/>
+      <defs>
+        <linearGradient id="threadGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#F2726B"/>
+          <stop offset="35%" stop-color="#D4A24C"/>
+          <stop offset="65%" stop-color="#4FA8A0"/>
+          <stop offset="100%" stop-color="#E88AA0"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <nav class="tabs">
+    <button class="tab active" data-page="Greeting">
+      <svg class="doodle" viewBox="0 0 24 24"><path d="M8 12a4 4 0 100-8 4 4 0 000 8zM8 12a4 4 0 104 4"/><path d="M16 12a4 4 0 110 8 4 4 0 010-8z"/></svg>
+      Greeting
+    </button>
+    <button class="tab" data-page="puzzle">
+      <svg class="doodle" viewBox="0 0 24 24"><path d="M12 17v.01M12 13.5c0-1.5 2-1.5 2-3.5a2 2 0 00-4 0"/><circle cx="12" cy="12" r="9"/></svg>
+     Answer mee
+    </button>
+    <button class="tab locked" data-page="photos">
+      <svg class="doodle" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+      Photos
+    </button>
+    <button class="tab locked" data-page="birthday greeting">
+      <svg class="doodle" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+      Birthday greeting
+    </button>
+    <button class="tab locked" data-page="playlist">
+      <svg class="doodle" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+      Playlist
+    </button>
+    <button class="tab locked" data-page="wish">
+      <svg class="doodle" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+      Wish
+    </button>
+  </nav>
+
+  <div class="pages">
+
+    <!-- Greeting -->
+    <section class="page active" id="Greeting">
+      <div class="Greeting">
+        <p class="eyebrow">Wishing you a day filled with happiness, love and all your favorite things.💫✨</p>
+        <div class="infinity-mark">
+          <svg width="70" height="40" viewBox="0 0 70 40">
+            <path d="M18 20a10 10 0 100 0.01M52 20a10 10 0 110 0.01M18 20h34" fill="none" stroke="#3B2A34" stroke-width="3" stroke-linecap="round"/>
+            <path d="M8 20a10 10 0 1020 0 10 10 0 00-20 0zM42 20a10 10 0 1020 0 10 10 0 00-20 0z" fill="none" stroke="#F2726B" stroke-width="3"/>
+          </svg>
+        </div>
+        <h1>Happiest Birthday<br><span class="name">to my dear A.Amreen💗</span></h1>
+        <p class="sub">forever &amp; always — no beginning, no end, irreplaceable one ♾️</p>
+        <div class="Greeting-doodles">
+          <svg class="doodle" width="42" height="42" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9C0.8 8 2 4 6 4c2 0 3.5 1.3 4 2.5C10.5 5.3 12 4 14 4c4 0 5.2 4 3.5 8-2.5 4.4-9.5 9-9.5 9z"/></svg>
+          <svg class="doodle" width="42" height="42" viewBox="0 0 24 24"><path d="M6 20a8 8 0 100-16 8 8 0 100 16M18 20a8 8 0 100-16 8 8 0 100 16" transform="translate(0,-2) scale(0.75)"/></svg>
+          <svg class="doodle" width="42" height="42" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M9 10h.01M15 10h.01M8 15c1.5 1.5 6.5 1.5 8 0"/></svg>
+        </div>
+        <button class="open-btn" onclick="goTo('puzzle')">prove you're my Bestest →</button>
+      </div>
+    </section>
+
+    <!-- Truth or Truth 🤣-->
+    <section class="page" id="puzzle">
+      <div class="puzzlewrap">
+        <h2>a few honest questions, from Irfan 💛</h2>
+        <p class="eyebrow">Answer by ur own words 😉</p>
+        <div class="progress-dots" id="progressDots">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <p class="quiz-count" id="quizCount">Question 1 of 4</p>
+        <div class="quiz-box">
+          <p class="quiz-q" id="quizQ"></p>
+          <textarea class="answer-input" id="answerInput" placeholder="type your answer here..."></textarea>
+          <p class="quiz-feedback" id="quizFeedback"></p>
+          <button class="next-btn" id="nextBtn">Next →</button>
+          <p class="sending-birthday greeting" id="sendingNote"></p>
+        </div>
+        <div class="unlocked-msg" id="unlockedMsg">
+          <p class="eyebrow">🔓 thank you for answering honestly. it's all yours now —</p>
+          <button class="open-btn" onclick="goTo('photos')">continue →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTOS -->
+    <section class="page" id="photos">
+      <h2>Our photos </h2>
+      <p class="eyebrow">Admissible evidence in the court of best friendship</p>
+      <div class="polaroids">
+        <figure class="polaroid">
+          <div class="tape"></div>
+          <!-- Image should be in the same folder as index.html -->
+          <div class="frame"><img src="WhatsApp Image 2026-07-20 at 1.29.40 PM.jpeg" style="width:100%;height:100%;object-fit:Greeting;"></div>
+          <figcaption>Birthday girl </figcaption>
+        </figure>
+        <figure class="polaroid">
+          <div class="tape"></div>
+          <!-- REPLACE THIS: swap the div below for <img src="your-photo2.jpg" style="width:100%;height:100%;object-fit:Greeting;"> -->
+          <div class="frame"><img src="WhatsApp Image 2026-07-20 at 1.29.40 PM (1).jpeg" style="width:100%;height:100%;object-fit:Greeting;"></div>
+          <figcaption>My ulagam 🌍</figcaption>
+        </figure>
+        <figure class="polaroid">
+          <div class="tape"></div>
+          <!-- REPLACE THIS: swap the div below for <img src="your-photo3.jpg" style="width:100%;height:100%;object-fit:Greeting;"> -->
+          <div class="frame"><img src="WhatsApp Image 2026-07-20 at 1.29.41 PM.jpeg" style="width:100%;height:100%;object-fit:Greeting;"></div>
+          <figcaption>iconic Friendship ♾️</figcaption>
+        </figure>
+      </div>
+      <button class="open-btn navigation-next" type="button" onclick="goTo('birthday greeting')">continue →</button>
+    </section>
+
+    <!-- BIRTHDAY GREETING -->
+    <section class="page" id="birthday greeting">
+      <h2>A birthday greeting, only slightly emotional 💌</h2>
+      <div class="notepaper">
+        <!-- REPLACE THIS paragraph with your real personal message -->
+        <p>
+          Dear Amreenaeee💗🫂,<br><br>
+          [Wish you happiest birthday to you my bestest one 💗🥳🎉your more then sister and more than friend 🫂 . Have a blessing year my dear ❤️‍🩹🫂 I pray that this new year brings you endless happiness, gud health, success don't worry maa I will always there for uu amreenaeeee 🥺🫂 May all your dreams come true Inshallah 🫂 u make my life more special you understand me more then anyone ur something special to me paa 🥹💎 for your kind heart ❤️ evening will be good and better . Meet u soon my dear human painkiller 💗🌍🫂. You've been my shoulder to cry on my partner in laughter and life wouldn't be the same without your love, support,and friendship ❤️‍🩹 I think God every day for blessing me with a bestest friend 💕 like you. I didn't know what to give you because you already have a lot so I make this greeting website for my bestest one 🥹🫂 Love you soo much I never break ur trust promise paa 🎉🥳 I will be there for you . Once again Happiest birthday to you my dear amreenaaaaaaaaaeeeeeeeeeeeeee 🎉🎈🥳 the one who knows me better than anyone else. 🫀🎂]<br><br>
+          —BY Irfan, your favorite person & Your Bestest One, probably ♾️
+        </p>
+      </div>
+      <button class="open-btn navigation-next" type="button" onclick="goTo('playlist')">continue →</button>
+    </section>
+
+    <!-- PLAYLIST -->
+    <section class="page" id="playlist">
+      <h2>Our Friendship Anthems 🎧</h2>
+      <p class="eyebrow">Lyrics tells everything and especially about our bond my dear Friendaeee</p>
+      <div class="cassette">
+        <svg width="140" height="90" viewBox="0 0 140 90">
+          <rect x="2" y="2" width="136" height="86" rx="10" fill="none" stroke="#3B2A34" stroke-width="2.4"/>
+          <circle cx="45" cy="45" r="16" fill="none" stroke="#3B2A34" stroke-width="2.4"/>
+          <circle cx="95" cy="45" r="16" fill="none" stroke="#3B2A34" stroke-width="2.4"/>
+          <circle cx="45" cy="45" r="4" fill="#3B2A34"/>
+          <circle cx="95" cy="45" r="4" fill="#3B2A34"/>
+          <rect x="30" y="65" width="80" height="10" rx="2" fill="none" stroke="#3B2A34" stroke-width="2"/>
+          <text x="70" y="73" font-family="Baloo 2" font-size="7" text-anchor="middle" fill="#3B2A34">Amreen's vibes ♾️</text>
+        </svg>
+      </div>
+      <!-- REPLACE THIS: swap YOUR_PLAYLIST_ID with your real Spotify playlist ID (see instructions) -->
+      <div class="spotify-embed">
+        <iframe
+          src="https://open.spotify.com/embed/playlist/3bScOzKD5mY2ETzQlzF5wd?utm_source=generator&theme=0"
+          width="100%"
+          height="380"
+          frameborder="0"
+          allowfullscreen=""
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy">
+        </iframe>
+      </div>
+      <button class="open-btn navigation-next" type="button" onclick="goTo('wish')">continue →</button>
+    </section>
+
+    <!-- WISH -->
+    <section class="page" id="wish">
+      <div class="wishwrap">
+        <h2>make a wish & blow 🎂</h2>
+        <p class="eyebrow">click and blow the candle To start the Wonderfull Day🤗 🫂 </p>
+        <button class="cake-btn" type="button" aria-label="Blow out the birthday candle" onclick="blowCandle()">
+          <svg id="cakeSvg" width="230" height="230" viewBox="0 0 100 100">
+            <rect x="20" y="60" width="60" height="28" rx="4" fill="#D4A24C" stroke="#3B2A34" stroke-width="2.4"/>
+            <rect x="20" y="72" width="60" height="4" fill="#F2726B"/>
+            <rect x="46" y="40" width="8" height="22" fill="#fff" stroke="#3B2A34" stroke-width="2"/>
+            <path id="flame" d="M50 40 Q43 32 50 22 Q57 32 50 40 Z" fill="#F2726B" stroke="#3B2A34" stroke-width="1.2"/>
+            <path id="flameInner" d="M50 37 Q47 32 50 28 Q53 32 50 37 Z" fill="#FFD76A"/>
+            <path id="smoke" d="M50 37 C43 31 57 28 50 20 C44 14 56 10 51 4" fill="none" stroke="#8F8589" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <div id="wishText">
+          <p class="final-msg">🎉 Happiest Birthday Amreenaeeee! Our Friendship will never end My promis — forever &amp; Ever maa 🫂. ♾️<br>—By Irfanaeeeee</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECRET ANSWERS PAGE (only for Irfan) -->
+    <section class="page" id="answers">
+      <div class="answerswrap">
+        <h2>what she said 💌</h2>
+        <p class="eyebrow">only visible to you</p>
+        <div id="answersList"></div>
+        <button class="next-btn" onclick="goTo('wish')">close</button>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<footer class="hint">By Irfan for Amreen's birthday — forever &amp; Ever ♾️<button class="secret-link" onclick="openAnswers()">🔒</button></footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
